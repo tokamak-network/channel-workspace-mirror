@@ -5,6 +5,9 @@ Reusable server implementation for channel workspace mirror artifacts.
 This repository is DApp-agnostic. A deployment can be scoped per channel, per operator group, or per
 DApp, but the code serves the same channel workspace mirror protocol for every deployment.
 
+For operator handover notes covering the mirror server, public observer, AWS worker, and mirror
+uploader worker bot, see `DEVELOPER-NOTES.md`.
+
 ## Production Domains
 
 The production canonical observer domain for this deployment is `observer.tonigma.network`.
